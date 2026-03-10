@@ -1,10 +1,10 @@
-💰 Tip Calculator
+# 💰 Tip Calculator
 
 The Tip Calculator is a simple web application that helps users quickly calculate the tip amount and total bill based on the bill value and selected tip percentage.
 
 This project demonstrates basic frontend web development concepts, including UI design, user input handling, and dynamic calculations using JavaScript.
 
-🚀 Features
+# 🚀 Features
 
 💵 Bill Amount Input
 Enter the total bill amount.
@@ -21,7 +21,7 @@ Option to divide the bill among multiple people.
 📱 Responsive Interface
 Works on desktop and mobile screens.
 
-🛠 Tech Stack
+# 🛠 Tech Stack
 📱 Android Development
 
 Used for building the mobile application.
@@ -34,7 +34,7 @@ Used to design the user interface.
 
 Jetpack Compose – Modern Android toolkit for building native UI
 
-⚙️ Development Tools
+# ⚙️ Development Tools
 
 Android Studio – IDE used for developing the Android application
 
@@ -44,7 +44,7 @@ Git – Version control system
 
 GitHub – Repository hosting and collaboration platform
 
-📦 Android Libraries / Components
+# 📦 Android Libraries / Components
 
 Material Design Components
 
